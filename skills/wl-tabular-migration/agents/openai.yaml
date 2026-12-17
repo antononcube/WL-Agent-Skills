@@ -1,0 +1,7 @@
+interface:
+  display_name: "WL Tabular Migration"
+  short_description: "Safely migrate WL Dataset workflows to Tabular"
+  default_prompt: "Use $wl-tabular-migration to assess and migrate this Wolfram Language package from Dataset to Tabular."
+
+policy:
+  allow_implicit_invocation: false
